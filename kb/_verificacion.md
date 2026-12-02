@@ -1,4 +1,4 @@
-# Verificación de la base de conocimiento · 2026-11-01
+# Verificación de la base de conocimiento · 2026-12-02
 
 68 afirmaciones: **61 OK**, **0 con desviación**, 7 de comprobación manual (fuente sin API), 0 sin dato.
 
@@ -42,14 +42,14 @@
 | OK | HOUST | HOUST | 2009-04-01 | Abril 2009: 478.000 | 478 | 478.00 (2009-04-01) | afirmado 478.0 · real 478.000 (2009-04-01) · tol ±30.0 |
 | OK | ICSA | ICSA | 2020-03-28 | Semana del 28 de marzo de 2020: 6,6 M publicado, 5,9 M en la serie revisada | 5946000 | 5946000.00 (2020-03-28) | afirmado 5946000.0 · real 5946000.000 (2020-03-28) · tol ±200000.0 |
 | OK | ICSA | ICSA | 2024-07-31 | Julio 2024: pico de 250.000 | 250000 | 248000.00 (2024-07-27) | afirmado 250000.0 · real 248000.000 (2024-07-27) · tol ±10000.0 |
-| OK | INDPRO | INDPRO | 2016-01-01 | Enero 2016: −3,2 % interanual, el mínimo del episodio | -3.2 | -3.24 (2016-01-01) | afirmado -3.2 · real -3.236 (2016-01-01) · tol ±0.6 |
+| OK | INDPRO | INDPRO | 2016-01-01 | Enero 2016: −3,2 % interanual, el mínimo del episodio | -3.2 | -3.22 (2016-01-01) | afirmado -3.2 · real -3.219 (2016-01-01) · tol ±0.6 |
 | OK | JTSJOL | JTSJOL | 2022-03-01 | Marzo 2022: 12,3 millones de vacantes | 12300 | 12301.00 (2022-03-01) | afirmado 12300.0 · real 12301.000 (2022-03-01) · tol ±300.0 |
 | OK | MORTGAGE30US | MORTGAGE30US | 2021-01-31 | Enero 2021: mínimo histórico 2,65 % | 2.65 | 2.65 (2021-01-07) | afirmado 2.65 · real 2.650 (2021-01-07) · tol ±0.05 |
 | OK | MORTGAGE30US | MORTGAGE30US | 2023-10-31 | Octubre 2023: 7,8 % | 7.8 | 7.79 (2023-10-26) | afirmado 7.8 · real 7.790 (2023-10-26) · tol ±0.1 |
 | OK | MORTGAGE30US | MORTGAGE30US | 2006-07-31 | 2006: 6,8 % | 6.8 | 6.80 (2006-07-20) | afirmado 6.8 · real 6.800 (2006-07-20) · tol ±0.1 |
-| OK | NFCI | NFCI | 2007-12-31 | Diciembre 2007: +0,6 (desde −0,8 en junio) | 0.6 | 0.60 (2007-12-14) | afirmado 0.6 · real 0.605 (2007-12-14) · tol ±0.3 |
-| OK | NFCI | NFCI | 2008-11-30 | Noviembre 2008: máximo de la serie +3,1 | 3.1 | 3.11 (2008-11-28) | afirmado 3.1 · real 3.110 (2008-11-28) · tol ±0.2 |
-| OK | NFCI | NFCI | 2022-10-31 | Octubre 2022: máximo del ciclo en torno a −0,1, sin llegar a positivo | -0.1 | -0.09 (2022-10-07) | afirmado -0.1 · real -0.089 (2022-10-07) · tol ±0.2 |
+| OK | NFCI | NFCI | 2007-12-31 | Diciembre 2007: +0,6 (desde −0,8 en junio) | 0.6 | 0.57 (2007-12-14) | afirmado 0.6 · real 0.573 (2007-12-14) · tol ±0.3 |
+| OK | NFCI | NFCI | 2008-11-30 | Noviembre 2008: máximo de la serie +3,1 | 3.1 | 3.09 (2008-11-28) | afirmado 3.1 · real 3.088 (2008-11-28) · tol ±0.2 |
+| OK | NFCI | NFCI | 2022-10-31 | Octubre 2022: máximo del ciclo en torno a −0,1, sin llegar a positivo | -0.1 | -0.10 (2022-10-07) | afirmado -0.1 · real -0.097 (2022-10-07) · tol ±0.2 |
 | OK | PAYEMS | PAYEMS | 2020-04-01 | Abril 2020: −20,5 millones | -20500 | -20469.00 (2020-04-01) | afirmado -20500.0 · real -20469.000 (2020-04-01) · tol ±500.0 |
 | OK | PAYEMS | PAYEMS | 2023-01-01 | Enero 2023: +517k (primera estimación; la serie actual está revisada) | 517 | 434.00 (2023-01-01) | afirmado 517.0 · real 434.000 (2023-01-01) · tol ±120.0 |
 | OK | PCEPILFE | PCEPILFE | 2022-02-01 | Febrero 2022: PCE subyacente 5,4 % | 5.4 | 5.57 (2022-02-01) | afirmado 5.4 · real 5.569 (2022-02-01) · tol ±0.2 |
