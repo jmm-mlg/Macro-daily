@@ -1,11 +1,11 @@
 {
- "date": "2026-11-30",
+ "date": "2026-12-02",
  "exposicion": {
   "banda_pct": "50-70",
   "nuevas_posiciones": "solo con factores claros y micro a favor, mitad de tamaño",
   "factor_tamano": 0.5,
   "posicion_max_pct": 5.0,
-  "motivo": "régimen Mixto / transición con tensión baja (tabla del nivel 5 de la guía)"
+  "motivo": "régimen Mixto / transición con tensión media (tabla del nivel 5 de la guía)"
  },
  "abrir_hoy": {
   "respuesta": "no",
@@ -19,6 +19,10 @@
   },
   {
    "sector": "Industriales",
+   "motivo": "sesgo -1"
+  },
+  {
+   "sector": "Materiales",
    "motivo": "sesgo -1"
   },
   {
@@ -38,19 +42,11 @@
    "motivo": "sesgo -2"
   },
   {
-   "sector": "Materiales",
-   "motivo": "sesgo -2"
-  },
-  {
    "sector": "Servicios de comunicación",
    "motivo": "sesgo -2"
   },
   {
    "sector": "Tecnología de la información",
-   "motivo": "sesgo -2"
-  },
-  {
-   "sector": "Utilities",
    "motivo": "sesgo -2"
   }
  ],
@@ -111,23 +107,11 @@
    {
     "serie": "JPY=X",
     "umbral": 150,
-    "valor_actual": 159.72799682617188,
+    "valor_actual": 160.73300170898438,
     "si_se_cruza": {
      "sector_Financiero": "-1 → -2"
     },
     "texto": "Dólar-yen < 150: el yen se fortalece; riesgo de deshacer del carry (ago-2024 fue 162 → 142)."
-   },
-   {
-    "serie": "BAMLH0A0HYM2",
-    "umbral": 4.0,
-    "valor_actual": 3.68,
-    "si_se_cruza": {
-     "sector_Financiero": "-1 → +0",
-     "sector_Industriales": "-1 → +0",
-     "sector_Materiales": "-2 → -1",
-     "sector_Utilities": "-2 → -1"
-    },
-    "texto": "HY > 400 pb: el crédito suele avisar 4-8 semanas antes que la bolsa."
    },
    {
     "serie": "UNRATE",
@@ -139,23 +123,31 @@
     "texto": "Paro > 4,5%: regla de Sahm en marcha (0,5 pp sobre el mínimo de 12 meses)."
    },
    {
-    "serie": "^VIX",
-    "umbral": 25,
-    "valor_actual": 22.729999542236328,
+    "serie": "BAMLH0A0HYM2",
+    "umbral": 4.0,
+    "valor_actual": 3.6,
     "si_se_cruza": {
      "sin_cambios": "no altera régimen ni sesgos; solo la lectura"
     },
-    "texto": "VIX > 25: régimen de miedo; históricamente mejor comprar que vender."
+    "texto": "HY > 400 pb: el crédito suele avisar 4-8 semanas antes que la bolsa."
    },
    {
     "serie": "DGS10",
     "umbral": 5.5,
-    "valor_actual": 4.85,
+    "valor_actual": 4.93,
     "si_se_cruza": {
-     "tension": "baja → media",
-     "score_liquidez": "+0 → -1"
+     "sin_cambios": "no altera régimen ni sesgos; solo la lectura"
     },
     "texto": "Treasury 10 años > 5,50%: compite de frente con un earnings yield del 4%."
+   },
+   {
+    "serie": "CCSA",
+    "umbral": 2000000,
+    "valor_actual": 1697000.0,
+    "si_se_cruza": {
+     "sin_cambios": "no altera régimen ni sesgos; solo la lectura"
+    },
+    "texto": "Continuadas > 2 M: el mercado laboral deja de absorber; precede a la subida del paro."
    }
   ],
   "datos_semana": [
@@ -204,18 +196,13 @@
      "sin_cambios": true
     },
     "si_baja": {
-     "regimen": "Mixto / transición → Reflación",
-     "score_crecimiento": "+0 → +1",
-     "sector_Energía": "+0 → +2",
-     "sector_Financiero": "-1 → +0",
-     "sector_Industriales": "-1 → +0",
-     "sector_Materiales": "-2 → +0"
+     "sin_cambios": true
     }
    }
   ]
  },
  "historial_regimen": {
-  "dias_en_regimen": 10,
+  "dias_en_regimen": 11,
   "ultimo_cambio": "2026-11-13",
   "secuencia_90d": [
    {
@@ -243,12 +230,12 @@
     "hace_20d": 1
    },
    "liquidez": {
-    "hoy": 0,
+    "hoy": -1,
     "hace_5d": -1,
     "hace_20d": 0
    },
    "riesgo": {
-    "hoy": -1,
+    "hoy": 0,
     "hace_5d": -1,
     "hace_20d": -1
    }
@@ -256,41 +243,45 @@
  },
  "cambios": {
   "vs_ayer": {
-   "fecha": "2026-11-27",
-   "tension": "media → baja",
-   "score_liquidez": "-1 → +0",
-   "sector_Financiero": "+0 → -1",
-   "sector_Industriales": "+0 → -1",
-   "sector_Materiales": "-1 → -2",
-   "sector_Utilities": "-1 → -2"
+   "fecha": "2026-11-30",
+   "tension": "baja → media",
+   "score_liquidez": "+0 → -1",
+   "score_riesgo": "-1 → +0",
+   "sector_Utilities": "-2 → +0",
+   "sector_Materiales": "-2 → -1"
   },
   "vs_5d": {
-   "fecha": "2026-11-23",
-   "tension": "media → baja",
-   "score_liquidez": "-1 → +0",
+   "fecha": "2026-11-24",
+   "score_riesgo": "-1 → +0",
+   "sector_Utilities": "-1 → +0",
    "sector_Financiero": "+0 → -1",
    "sector_Industriales": "+0 → -1",
-   "sector_Consumo básico": "-1 → -2",
-   "sector_Materiales": "+0 → -2",
-   "sector_Utilities": "-1 → -2"
+   "sector_Materiales": "+0 → -1",
+   "sector_Consumo básico": "-1 → -2"
   },
   "disparadores_que_se_mueven": [
    {
-    "serie": "^VIX",
-    "distancia_antes": -1.82,
-    "distancia_hoy": 2.27,
+    "serie": "BAMLH0A0HYM2",
+    "distancia_antes": 0.32,
+    "distancia_hoy": 0.4,
     "se_acerca": false
    },
    {
     "serie": "DGS10",
-    "distancia_antes": 0.59,
-    "distancia_hoy": 0.65,
-    "se_acerca": false
+    "distancia_antes": 0.65,
+    "distancia_hoy": 0.57,
+    "se_acerca": true
    },
    {
     "serie": "T10Y2Y",
-    "distancia_antes": 0.24,
-    "distancia_hoy": 0.25,
+    "distancia_antes": 0.25,
+    "distancia_hoy": 0.19,
+    "se_acerca": true
+   },
+   {
+    "serie": "^VIX",
+    "distancia_antes": 2.27,
+    "distancia_hoy": 5.74,
     "se_acerca": false
    }
   ]
@@ -301,46 +292,47 @@
    "avisos": [
     "sector con sesgo -1: revisar"
    ],
-   "R": 0.22004418086678978,
-   "dist_stop_pct": 5.9
+   "R": 0.2713969159712482,
+   "dist_stop_pct": 6.2
   },
   {
    "ticker": "TMO",
    "avisos": [
     "sector con sesgo -1: revisar"
    ],
-   "R": -0.6009727976941095,
-   "dist_stop_pct": 3.2
+   "R": -0.7142853184533196,
+   "dist_stop_pct": 2.3
   },
   {
    "ticker": "CME",
    "avisos": [
     "sector con sesgo -1: revisar"
    ],
-   "R": -0.0872586321632621,
-   "dist_stop_pct": 4.2
+   "R": 0.20498521968598482,
+   "dist_stop_pct": 5.5
   },
   {
    "ticker": "FAST",
    "avisos": [
     "sector con sesgo -1: revisar"
    ],
-   "R": -0.9662921919804836,
-   "dist_stop_pct": 0.2
+   "R": -0.7490630417727355,
+   "dist_stop_pct": 1.3
   },
   {
    "ticker": "ADP",
    "avisos": [
     "sector con sesgo -1: revisar"
    ],
-   "R": 0.5471179997809544,
-   "dist_stop_pct": 6.3
+   "R": 0.4244558744341382,
+   "dist_stop_pct": 5.9
   }
  ],
  "que_no_hacer": [
   "No abrir en Financiero (sesgo -1)",
   "No abrir en Industriales (sesgo -1)",
+  "No abrir en Materiales (sesgo -1)",
   "No abrir en Salud (sesgo -1)",
-  "No abrir en Consumo básico (sesgo -2)"
+  "No aumentar exposición agregada con la prima de riesgo comprimida"
  ]
 }

@@ -1,55 +1,55 @@
 {
  "series": {
   "DFF": {
-   "value": 3.88,
-   "chg": 0.0,
-   "pct": 68.75169975523525,
-   "date": "2026-11-26",
+   "value": 3.89,
+   "chg": 0.010000000000000231,
+   "pct": 71.07909758086437,
+   "date": "2026-11-30",
    "name": "Fed Funds efectivo",
    "block": "Tipos",
    "unit": "%"
   },
   "DGS2": {
-   "value": 4.61,
-   "chg": -0.0699999999999994,
-   "pct": 89.10536779324055,
-   "date": "2026-11-25",
+   "value": 4.74,
+   "chg": 0.1800000000000006,
+   "pct": 92.36580516898609,
+   "date": "2026-11-30",
    "name": "Treasury 2 años",
    "block": "Tipos",
    "unit": "%"
   },
   "DGS10": {
-   "value": 4.85,
-   "chg": -0.15000000000000036,
-   "pct": 97.61431411530815,
-   "date": "2026-11-25",
+   "value": 4.93,
+   "chg": -0.010000000000000675,
+   "pct": 98.05168986083498,
+   "date": "2026-11-30",
    "name": "Treasury 10 años",
    "block": "Tipos",
    "unit": "%"
   },
   "T10Y2Y": {
-   "value": 0.25,
-   "chg": -0.13,
-   "pct": 38.712241653418126,
-   "date": "2026-11-27",
+   "value": 0.19,
+   "chg": -0.19,
+   "pct": 32.56461232604374,
+   "date": "2026-11-30",
    "name": "Curva 10y-2y",
    "block": "Tipos",
    "unit": "pp"
   },
   "DFII10": {
-   "value": 2.73,
-   "chg": 0.06999999999999984,
-   "pct": 98.76739562624255,
-   "date": "2026-11-25",
+   "value": 2.78,
+   "chg": 0.17999999999999972,
+   "pct": 98.92644135188867,
+   "date": "2026-11-30",
    "name": "Tipo real 10 años (TIPS)",
    "block": "Tipos",
    "unit": "%"
   },
   "T10YIE": {
    "value": 2.15,
-   "chg": -0.22999999999999998,
-   "pct": 42.209856915739266,
-   "date": "2026-11-27",
+   "chg": -0.18999999999999995,
+   "pct": 42.14711729622266,
+   "date": "2026-11-30",
    "name": "Breakeven inflación 10 años",
    "block": "Tipos",
    "unit": "%"
@@ -57,7 +57,7 @@
   "WALCL": {
    "value": -0.1395545054685532,
    "chg": 0.1181070227136094,
-   "pct": 36.0,
+   "pct": 36.06870229007634,
    "date": "2026-11-25",
    "name": "Balance de la Fed",
    "block": "Tipos",
@@ -66,8 +66,8 @@
   "ECBDFR": {
    "value": 2.5,
    "chg": 0.0,
-   "pct": 76.06628633523499,
-   "date": "2026-11-30",
+   "pct": 76.03260869565217,
+   "date": "2026-12-01",
    "name": "BCE facilidad de depósito",
    "block": "Tipos",
    "unit": "%"
@@ -163,10 +163,10 @@
    "unit": "pers."
   },
   "JTSJOL": {
-   "value": 7523.0,
-   "chg": 333.0,
-   "pct": 62.18487394957983,
-   "date": "2026-09-01",
+   "value": 7739.0,
+   "chg": 214.0,
+   "pct": 66.66666666666666,
+   "date": "2026-10-01",
    "name": "Vacantes JOLTS",
    "block": "Empleo",
    "unit": "miles"
@@ -182,9 +182,9 @@
   },
   "JTSQUR": {
    "value": 2.1,
-   "chg": 0.20000000000000018,
-   "pct": 21.84873949579832,
-   "date": "2026-09-01",
+   "chg": -0.10000000000000009,
+   "pct": 21.666666666666668,
+   "date": "2026-10-01",
    "name": "Tasa de renuncias (JOLTS)",
    "block": "Empleo",
    "unit": "%"
@@ -282,26 +282,26 @@
   "MORTGAGE30US": {
    "value": 7.21,
    "chg": -0.11000000000000032,
-   "pct": 96.38783269961976,
+   "pct": 96.38095238095238,
    "date": "2026-11-25",
    "name": "Hipoteca 30 años",
    "block": "Vivienda",
    "unit": "%"
   },
   "BAMLH0A0HYM2": {
-   "value": 3.68,
-   "chg": 0.54,
-   "pct": 95.1530612244898,
-   "date": "2026-11-27",
+   "value": 3.6,
+   "chg": 0.16000000000000014,
+   "pct": 94.00510204081633,
+   "date": "2026-11-30",
    "name": "Spread High Yield (OAS)",
    "block": "Crédito",
    "unit": "%"
   },
   "BAMLC0A0CM": {
-   "value": 0.97,
-   "chg": 0.10999999999999999,
-   "pct": 83.5249042145594,
-   "date": "2026-11-27",
+   "value": 0.96,
+   "chg": 0.020000000000000018,
+   "pct": 80.33205619412516,
+   "date": "2026-11-30",
    "name": "Spread Investment Grade (OAS)",
    "block": "Crédito",
    "unit": "%"
@@ -316,131 +316,131 @@
    "unit": "índice"
   },
   "DRCCLACBS": {
-   "value": 2.85,
-   "chg": -0.06000000000000005,
-   "pct": 69.23076923076923,
-   "date": "2026-04-01",
+   "value": 2.83,
+   "chg": -0.020000000000000018,
+   "pct": 67.5,
+   "date": "2026-07-01",
    "name": "Morosidad de tarjetas de crédito (bancos)",
    "block": "Crédito",
    "unit": "%"
   },
   "^GSPC": {
-   "value": 7344.64013671875,
-   "chg": -235.4296875,
-   "pct": 94.70752089136491,
-   "date": "2026-11-30",
+   "value": 7404.2001953125,
+   "chg": -175.86962890625,
+   "pct": 95.26273885350318,
+   "date": "2026-12-01",
    "name": "S&P 500",
    "block": "Mercado",
    "unit": "puntos"
   },
   "^VIX": {
-   "value": 22.729999542236328,
-   "chg": 3.309999465942383,
-   "pct": 79.13354531001589,
-   "date": "2026-11-30",
+   "value": 19.260000228881836,
+   "chg": -0.15999984741210938,
+   "pct": 64.42766295707473,
+   "date": "2026-12-01",
    "name": "VIX",
    "block": "Mercado",
    "unit": "índice"
   },
   "DX-Y.NYB": {
-   "value": 104.55999755859375,
-   "chg": 2.6800003051757812,
-   "pct": 86.9582504970179,
-   "date": "2026-11-30",
+   "value": 104.72899627685547,
+   "chg": 2.8489990234375,
+   "pct": 87.83300198807157,
+   "date": "2026-12-01",
    "name": "Dólar (DXY)",
    "block": "Mercado",
    "unit": "índice"
   },
   "CL=F": {
-   "value": 83.70999908447266,
-   "chg": -20.410003662109375,
-   "pct": 84.33399602385686,
-   "date": "2026-11-30",
+   "value": 86.18000030517578,
+   "chg": -17.94000244140625,
+   "pct": 86.60039761431412,
+   "date": "2026-12-01",
    "name": "Petróleo WTI",
    "block": "Mercado",
    "unit": "$/barril"
   },
   "HG=F": {
-   "value": 5.543499946594238,
-   "chg": -0.9149999618530273,
-   "pct": 90.73558648111332,
-   "date": "2026-11-30",
+   "value": 5.582499980926514,
+   "chg": -0.875999927520752,
+   "pct": 91.05367793240556,
+   "date": "2026-12-01",
    "name": "Cobre",
    "block": "Mercado",
    "unit": "$/lb"
   },
   "GC=F": {
-   "value": 3660.300048828125,
-   "chg": -238.599853515625,
-   "pct": 87.8727634194831,
-   "date": "2026-11-30",
+   "value": 3627.5,
+   "chg": -271.39990234375,
+   "pct": 87.67395626242545,
+   "date": "2026-12-01",
    "name": "Oro",
    "block": "Mercado",
    "unit": "$/oz"
   },
   "^TNX": {
-   "value": 4.9720001220703125,
-   "chg": 0.043000221252441406,
-   "pct": 98.40827695980899,
-   "date": "2026-11-30",
+   "value": 5.053999900817871,
+   "chg": 0.125,
+   "pct": 98.92558694787107,
+   "date": "2026-12-01",
    "name": "Treasury 10y (mercado)",
    "block": "Mercado",
    "unit": "%"
   },
   "EURUSD=X": {
-   "value": 1.0874292850494385,
-   "chg": -0.030851244926452637,
-   "pct": 27.258746635909265,
-   "date": "2026-11-30",
+   "value": 1.086130142211914,
+   "chg": -0.029555320739746094,
+   "pct": 26.066897347174162,
+   "date": "2026-12-02",
    "name": "Euro-dólar",
    "block": "Mercado",
    "unit": "$ por €"
   },
   "JPY=X": {
-   "value": 159.72799682617188,
-   "chg": 1.9239959716796875,
-   "pct": 97.38562091503267,
-   "date": "2026-11-30",
+   "value": 160.73300170898438,
+   "chg": 3.055999755859375,
+   "pct": 98.50057670126874,
+   "date": "2026-12-02",
    "name": "Dólar-yen (carry)",
    "block": "Mercado",
    "unit": "¥ por $"
   },
   "CNY=X": {
-   "value": 6.6407999992370605,
-   "chg": -0.02019977569580078,
-   "pct": 23.23076923076923,
-   "date": "2026-11-30",
+   "value": 6.664000034332275,
+   "chg": 0.0030002593994140625,
+   "pct": 24.31704501731435,
+   "date": "2026-12-01",
    "name": "Dólar-yuan",
    "block": "Mercado",
    "unit": "¥ por $"
   },
   "TTF=F": {
-   "value": 85.31500244140625,
-   "chg": -18.628997802734375,
-   "pct": 87.37991266375545,
-   "date": "2026-11-30",
+   "value": 83.0,
+   "chg": -20.944000244140625,
+   "pct": 86.59973810563073,
+   "date": "2026-12-01",
    "name": "Gas natural europeo (TTF)",
    "block": "Mercado",
    "unit": "€/MWh"
   },
   "CU_AU": {
-   "value": 1.5144933127460507,
-   "chg": -0.14199956222231158,
-   "pct": 16.73956262425447,
-   "date": "2026-11-30",
+   "value": 1.5389386577330155,
+   "chg": -0.11755421723534676,
+   "pct": 18.767395626242546,
+   "date": "2026-12-01",
    "name": "Ratio cobre/oro (x1000)",
    "block": "Mercado",
    "unit": "ratio"
   }
  },
  "analysis": {
-  "date": "2026-11-30",
+  "date": "2026-12-02",
   "scores": {
    "crecimiento": {
     "label": "Crecimiento",
     "score": 0,
-    "raw": 0.44,
-    "trend": 0.0,
+    "raw": 0.31,
+    "trend": -0.12,
     "trend_label": "estable",
     "coverage": "11/11",
     "detail": [
@@ -519,11 +519,11 @@
      {
       "series": "JTSQUR",
       "level": 0,
-      "trend": 1,
-      "signal": 1,
+      "trend": -1,
+      "signal": -1,
       "weight": 1,
       "value": 2.1,
-      "pct": 21.84873949579832
+      "pct": 21.666666666666668
      },
      {
       "series": "RSCCAS",
@@ -605,7 +605,7 @@
       "signal": -1,
       "weight": 1,
       "value": 2.15,
-      "pct": 42.209856915739266
+      "pct": 42.14711729622266
      },
      {
       "series": "CP0000EZ19M086NEST",
@@ -629,20 +629,20 @@
    },
    "liquidez": {
     "label": "Liquidez / tipos",
-    "score": 0,
-    "raw": -0.5,
-    "trend": 0.0,
-    "trend_label": "estable",
+    "score": -1,
+    "raw": -0.75,
+    "trend": -0.25,
+    "trend_label": "empeorando",
     "coverage": "6/6",
     "detail": [
      {
       "series": "DFII10",
       "level": 1,
-      "trend": 0,
-      "signal": -1,
+      "trend": 1,
+      "signal": -2,
       "weight": 3,
-      "value": 2.73,
-      "pct": 98.76739562624255
+      "value": 2.78,
+      "pct": 98.92644135188867
      },
      {
       "series": "NFCI",
@@ -656,20 +656,20 @@
      {
       "series": "DGS10",
       "level": 1,
-      "trend": -1,
-      "signal": 0,
+      "trend": 0,
+      "signal": -1,
       "weight": 2,
-      "value": 4.85,
-      "pct": 97.61431411530815
+      "value": 4.93,
+      "pct": 98.05168986083498
      },
      {
       "series": "BAMLH0A0HYM2",
       "level": 0,
-      "trend": 1,
-      "signal": -1,
+      "trend": 0,
+      "signal": 0,
       "weight": 2,
-      "value": 3.68,
-      "pct": 95.1530612244898
+      "value": 3.6,
+      "pct": 94.00510204081633
      },
      {
       "series": "WALCL",
@@ -678,7 +678,7 @@
       "signal": 0,
       "weight": 1,
       "value": -0.1395545054685532,
-      "pct": 36.0
+      "pct": 36.06870229007634
      },
      {
       "series": "MORTGAGE30US",
@@ -687,35 +687,35 @@
       "signal": -1,
       "weight": 1,
       "value": 7.21,
-      "pct": 96.38783269961976
+      "pct": 96.38095238095238
      }
     ]
    },
    "riesgo": {
     "label": "Apetito por el riesgo",
-    "score": -1,
-    "raw": -0.73,
-    "trend": -0.73,
+    "score": 0,
+    "raw": -0.27,
+    "trend": -0.27,
     "trend_label": "empeorando",
     "coverage": "7/7",
     "detail": [
      {
       "series": "^VIX",
       "level": 0,
-      "trend": 1,
-      "signal": -1,
+      "trend": 0,
+      "signal": 0,
       "weight": 3,
-      "value": 22.729999542236328,
-      "pct": 79.13354531001589
+      "value": 19.260000228881836,
+      "pct": 64.42766295707473
      },
      {
       "series": "BAMLH0A0HYM2",
       "level": 1,
-      "trend": 1,
-      "signal": -2,
+      "trend": 0,
+      "signal": -1,
       "weight": 2,
-      "value": 3.68,
-      "pct": 95.1530612244898
+      "value": 3.6,
+      "pct": 94.00510204081633
      },
      {
       "series": "^GSPC",
@@ -723,8 +723,8 @@
       "trend": -1,
       "signal": 0,
       "weight": 2,
-      "value": 7344.64013671875,
-      "pct": 94.70752089136491
+      "value": 7404.2001953125,
+      "pct": 95.26273885350318
      },
      {
       "series": "HG=F",
@@ -732,8 +732,8 @@
       "trend": -1,
       "signal": 0,
       "weight": 1,
-      "value": 5.543499946594238,
-      "pct": 90.73558648111332
+      "value": 5.582499980926514,
+      "pct": 91.05367793240556
      },
      {
       "series": "GC=F",
@@ -741,8 +741,8 @@
       "trend": -1,
       "signal": 1,
       "weight": 1,
-      "value": 3660.300048828125,
-      "pct": 87.8727634194831
+      "value": 3627.5,
+      "pct": 87.67395626242545
      },
      {
       "series": "T10Y2Y",
@@ -750,8 +750,8 @@
       "trend": -1,
       "signal": -1,
       "weight": 1,
-      "value": 0.25,
-      "pct": 38.712241653418126
+      "value": 0.19,
+      "pct": 32.56461232604374
      },
      {
       "series": "CU_AU",
@@ -759,8 +759,8 @@
       "trend": 0,
       "signal": -1,
       "weight": 1,
-      "value": 1.5144933127460507,
-      "pct": 16.73956262425447
+      "value": 1.5389386577330155,
+      "pct": 18.767395626242546
      }
     ]
    }
@@ -774,78 +774,78 @@
    "g": 0,
    "i": 1
   },
-  "tension": "baja",
+  "tension": "media",
   "factors": {
    "duracion": {
     "signal": 1,
     "label": "Tipo real alto",
-    "value": 2.73,
-    "pct": 98.76739562624255,
-    "chg": 0.06999999999999984,
+    "value": 2.78,
+    "pct": 98.92644135188867,
+    "chg": 0.17999999999999972,
     "why": "Activos de larga duración (REITs, utilities, growth) descuentan a tipo real."
    },
    "curva": {
-    "signal": 0,
+    "signal": -1,
     "label": "Curva empinando",
-    "value": 0.25,
-    "pct": 38.712241653418126,
-    "chg": -0.13,
+    "value": 0.19,
+    "pct": 32.56461232604374,
+    "chg": -0.19,
     "why": "Pendiente = margen de intermediación bancaria."
    },
    "petroleo": {
     "signal": 1,
     "label": "Petróleo caro",
-    "value": 83.70999908447266,
-    "pct": 84.33399602385686,
-    "chg": -20.410003662109375,
+    "value": 86.18000030517578,
+    "pct": 86.60039761431412,
+    "chg": -17.94000244140625,
     "why": "Transferencia de renta de consumidores/transporte a productores."
    },
    "dolar": {
     "signal": 1,
     "label": "Dólar fuerte",
-    "value": 104.55999755859375,
-    "pct": 86.9582504970179,
-    "chg": 2.6800003051757812,
+    "value": 104.72899627685547,
+    "pct": 87.83300198807157,
+    "chg": 2.8489990234375,
     "why": "Penaliza beneficios exteriores y materias primas en USD."
    },
    "credito": {
-    "signal": 1,
+    "signal": 0,
     "label": "Crédito tensándose",
-    "value": 3.68,
-    "pct": 95.1530612244898,
-    "chg": 0.54,
+    "value": 3.6,
+    "pct": 94.00510204081633,
+    "chg": 0.16000000000000014,
     "why": "Sectores apalancados sufren primero."
    },
    "cobre": {
     "signal": 1,
     "label": "Cobre caro",
-    "value": 5.543499946594238,
-    "pct": 90.73558648111332,
-    "chg": -0.9149999618530273,
+    "value": 5.582499980926514,
+    "pct": 91.05367793240556,
+    "chg": -0.875999927520752,
     "why": "Demanda industrial y de construcción global."
    },
    "hipoteca": {
     "signal": 1,
     "label": "Hipoteca cara",
     "value": 7.21,
-    "pct": 96.38783269961976,
+    "pct": 96.38095238095238,
     "chg": -0.11000000000000032,
     "why": "Vivienda, mejora del hogar, constructoras."
    },
    "yen": {
     "signal": 0,
     "label": "Yen subiendo (deshacer de carry)",
-    "value": 159.72799682617188,
-    "pct": 97.38562091503267,
-    "chg": 1.9239959716796875,
+    "value": 160.73300170898438,
+    "pct": 98.50057670126874,
+    "chg": 3.055999755859375,
     "why": "USDJPY cayendo más de 4 en un mes = el yen se aprecia de golpe; desapalancamiento de posiciones financiadas en yenes (ago-2024). Señal -1 x carga +0,5 = -0,5 en los sectores más comprados con carry. 2026-10-09."
    },
    "euro": {
-    "signal": -1,
+    "signal": 0,
     "label": "Euro moviéndose > 3 %/mes",
-    "value": 1.0874292850494385,
-    "pct": 27.258746635909265,
-    "chg": -0.030851244926452637,
+    "value": 1.086130142211914,
+    "pct": 26.066897347174162,
+    "chg": -0.029555320739746094,
     "why": "Sin carga sectorial en la matriz (es estadounidense); se usa en la narrativa y en la lectura de las empresas europeas de la watchlist: euro débil favorece a exportadoras europeas (LVMH, Airbus, SAP, Novo) y penaliza a las americanas que venden en Europa. 2026-10-09."
    }
   },
@@ -855,7 +855,7 @@
     "label": "Energía",
     "bias": 0,
     "base": 0,
-    "adjustment": 0.0,
+    "adjustment": 0.5,
     "drivers": [
      {
       "factor": "petroleo",
@@ -866,14 +866,29 @@
       "factor": "dolar",
       "label": "Dólar fuerte",
       "effect": -0.5
-     },
-     {
-      "factor": "credito",
-      "label": "Crédito tensándose",
-      "effect": -0.5
      }
     ],
     "behaviour": "Depende del crudo, no del ciclo: seguir inventarios y OPEP."
+   },
+   {
+    "sector": "utilities",
+    "label": "Utilities",
+    "bias": 0,
+    "base": 0,
+    "adjustment": -0.5,
+    "drivers": [
+     {
+      "factor": "duracion",
+      "label": "Tipo real alto",
+      "effect": -1
+     },
+     {
+      "factor": "curva",
+      "label": "Curva empinando",
+      "effect": 0.5
+     }
+    ],
+    "behaviour": "Rehén del bono largo: solo mejora si el 10 años cede."
    },
    {
     "sector": "financiero",
@@ -883,8 +898,8 @@
     "adjustment": -1.0,
     "drivers": [
      {
-      "factor": "credito",
-      "label": "Crédito tensándose",
+      "factor": "curva",
+      "label": "Curva empinando",
       "effect": -1
      }
     ],
@@ -903,6 +918,11 @@
       "effect": -0.5
      },
      {
+      "factor": "curva",
+      "label": "Curva empinando",
+      "effect": -0.5
+     },
+     {
       "factor": "petroleo",
       "label": "Petróleo caro",
       "effect": -0.5
@@ -913,17 +933,42 @@
       "effect": -0.5
      },
      {
-      "factor": "credito",
-      "label": "Crédito tensándose",
-      "effect": -0.5
-     },
-     {
       "factor": "cobre",
       "label": "Cobre caro",
       "effect": 1
      }
     ],
     "behaviour": "Pedidos vs. materias primas: si el cobre tiene razón, bien; si los pedidos, mal."
+   },
+   {
+    "sector": "materiales",
+    "label": "Materiales",
+    "bias": -1,
+    "base": 0,
+    "adjustment": -1.0,
+    "drivers": [
+     {
+      "factor": "petroleo",
+      "label": "Petróleo caro",
+      "effect": -0.5
+     },
+     {
+      "factor": "dolar",
+      "label": "Dólar fuerte",
+      "effect": -1
+     },
+     {
+      "factor": "cobre",
+      "label": "Cobre caro",
+      "effect": 1
+     },
+     {
+      "factor": "hipoteca",
+      "label": "Hipoteca cara",
+      "effect": -0.5
+     }
+    ],
+    "behaviour": "Mineras siguen al cobre; químicas al gas y al dólar."
    },
    {
     "sector": "salud",
@@ -975,7 +1020,7 @@
     "label": "Consumo discrecional",
     "bias": -2,
     "base": 0,
-    "adjustment": -3.5,
+    "adjustment": -2.5,
     "drivers": [
      {
       "factor": "duracion",
@@ -985,11 +1030,6 @@
      {
       "factor": "petroleo",
       "label": "Petróleo caro",
-      "effect": -1
-     },
-     {
-      "factor": "credito",
-      "label": "Crédito tensándose",
       "effect": -1
      },
      {
@@ -1005,16 +1045,11 @@
     "label": "Inmobiliario",
     "bias": -2,
     "base": 0,
-    "adjustment": -3.0,
+    "adjustment": -2.0,
     "drivers": [
      {
       "factor": "duracion",
       "label": "Tipo real alto",
-      "effect": -1
-     },
-     {
-      "factor": "credito",
-      "label": "Crédito tensándose",
       "effect": -1
      },
      {
@@ -1026,46 +1061,11 @@
     "behaviour": "Duración y refinanciaciones: el sector más sensible a cada dato de tipos."
    },
    {
-    "sector": "materiales",
-    "label": "Materiales",
-    "bias": -2,
-    "base": 0,
-    "adjustment": -1.5,
-    "drivers": [
-     {
-      "factor": "petroleo",
-      "label": "Petróleo caro",
-      "effect": -0.5
-     },
-     {
-      "factor": "dolar",
-      "label": "Dólar fuerte",
-      "effect": -1
-     },
-     {
-      "factor": "credito",
-      "label": "Crédito tensándose",
-      "effect": -0.5
-     },
-     {
-      "factor": "cobre",
-      "label": "Cobre caro",
-      "effect": 1
-     },
-     {
-      "factor": "hipoteca",
-      "label": "Hipoteca cara",
-      "effect": -0.5
-     }
-    ],
-    "behaviour": "Mineras siguen al cobre; químicas al gas y al dólar."
-   },
-   {
     "sector": "comunicacion",
     "label": "Servicios de comunicación",
     "bias": -2,
     "base": 0,
-    "adjustment": -2.0,
+    "adjustment": -1.5,
     "drivers": [
      {
       "factor": "duracion",
@@ -1075,11 +1075,6 @@
      {
       "factor": "dolar",
       "label": "Dólar fuerte",
-      "effect": -0.5
-     },
-     {
-      "factor": "credito",
-      "label": "Crédito tensándose",
       "effect": -0.5
      }
     ],
@@ -1090,7 +1085,7 @@
     "label": "Tecnología de la información",
     "bias": -2,
     "base": 0,
-    "adjustment": -2.0,
+    "adjustment": -1.5,
     "drivers": [
      {
       "factor": "duracion",
@@ -1101,34 +1096,9 @@
       "factor": "dolar",
       "label": "Dólar fuerte",
       "effect": -0.5
-     },
-     {
-      "factor": "credito",
-      "label": "Crédito tensándose",
-      "effect": -0.5
      }
     ],
     "behaviour": "El tipo real decide el múltiplo; los beneficios deciden quién aguanta."
-   },
-   {
-    "sector": "utilities",
-    "label": "Utilities",
-    "bias": -2,
-    "base": 0,
-    "adjustment": -1.5,
-    "drivers": [
-     {
-      "factor": "duracion",
-      "label": "Tipo real alto",
-      "effect": -1
-     },
-     {
-      "factor": "credito",
-      "label": "Crédito tensándose",
-      "effect": -0.5
-     }
-    ],
-    "behaviour": "Rehén del bono largo: solo mejora si el 10 años cede."
    }
   ],
   "divergences": [
@@ -1147,8 +1117,8 @@
     "gap": -30,
     "same_direction": true,
     "text": "Bolsa y tipo real en percentiles altos a la vez: la prima de riesgo se comprime.",
-    "pct_a": 94.70752089136491,
-    "pct_b": 98.76739562624255,
+    "pct_a": 95.26273885350318,
+    "pct_b": 98.92644135188867,
     "kind": "coincidencia"
    },
    {
@@ -1156,8 +1126,8 @@
     "b": "T10YIE",
     "gap": 40,
     "text": "El oro no sigue a las expectativas de inflación: se mueve por tipos reales o por refugio.",
-    "pct_a": 87.8727634194831,
-    "pct_b": 42.209856915739266,
+    "pct_a": 87.67395626242545,
+    "pct_b": 42.14711729622266,
     "kind": "divergencia"
    },
    {
@@ -1175,8 +1145,8 @@
     "b": "DGS10",
     "gap": 40,
     "text": "El ratio cobre/oro y el 10 años discrepan: o el bono anticipa debilidad o la subida de tipos es prima de plazo, no crecimiento.",
-    "pct_a": 16.73956262425447,
-    "pct_b": 97.61431411530815,
+    "pct_a": 18.767395626242546,
+    "pct_b": 98.05168986083498,
     "kind": "divergencia"
    }
   ],
@@ -1192,18 +1162,10 @@
    {
     "series": "JPY=X",
     "threshold": 150,
-    "value": 159.72799682617188,
+    "value": 160.73300170898438,
     "hit": false,
-    "distance": 9.73,
+    "distance": 10.73,
     "text": "Dólar-yen < 150: el yen se fortalece; riesgo de deshacer del carry (ago-2024 fue 162 → 142)."
-   },
-   {
-    "series": "BAMLH0A0HYM2",
-    "threshold": 4.0,
-    "value": 3.68,
-    "hit": false,
-    "distance": 0.32,
-    "text": "HY > 400 pb: el crédito suele avisar 4-8 semanas antes que la bolsa."
    },
    {
     "series": "UNRATE",
@@ -1214,19 +1176,19 @@
     "text": "Paro > 4,5%: regla de Sahm en marcha (0,5 pp sobre el mínimo de 12 meses)."
    },
    {
-    "series": "^VIX",
-    "threshold": 25,
-    "value": 22.729999542236328,
+    "series": "BAMLH0A0HYM2",
+    "threshold": 4.0,
+    "value": 3.6,
     "hit": false,
-    "distance": 2.27,
-    "text": "VIX > 25: régimen de miedo; históricamente mejor comprar que vender."
+    "distance": 0.4,
+    "text": "HY > 400 pb: el crédito suele avisar 4-8 semanas antes que la bolsa."
    },
    {
     "series": "DGS10",
     "threshold": 5.5,
-    "value": 4.85,
+    "value": 4.93,
     "hit": false,
-    "distance": 0.65,
+    "distance": 0.57,
     "text": "Treasury 10 años > 5,50%: compite de frente con un earnings yield del 4%."
    },
    {
@@ -1246,11 +1208,19 @@
     "text": "Ahorro < 3,5 %: el consumo nominal se sostiene con ahorro; se agota en 2-3 trimestres."
    },
    {
+    "series": "T10Y2Y",
+    "threshold": 0,
+    "value": 0.19,
+    "hit": false,
+    "distance": 0.19,
+    "text": "Curva invertida de nuevo: el mercado vuelve a descontar recesión."
+   },
+   {
     "series": "DRCCLACBS",
     "threshold": 3.5,
-    "value": 2.85,
+    "value": 2.83,
     "hit": false,
-    "distance": 0.65,
+    "distance": 0.67,
     "text": "Morosidad de tarjetas > 3,5 %: el consumidor de renta baja ha agotado el crédito."
    },
    {
@@ -1262,12 +1232,12 @@
     "text": "Peticiones > 240k: las empresas empiezan a despedir."
    },
    {
-    "series": "T10Y2Y",
-    "threshold": 0,
-    "value": 0.25,
+    "series": "^VIX",
+    "threshold": 25,
+    "value": 19.260000228881836,
     "hit": false,
-    "distance": 0.25,
-    "text": "Curva invertida de nuevo: el mercado vuelve a descontar recesión."
+    "distance": 5.74,
+    "text": "VIX > 25: régimen de miedo; históricamente mejor comprar que vender."
    },
    {
     "series": "CPIAUCSL",
